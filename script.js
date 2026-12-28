@@ -8,7 +8,7 @@
   var T = {
     en: {
       mantra: "ॐ श्री गणेशाय नमः",
-      mantraSub: "With the blessings of the Almighty and our elders",
+      mantraSub: "With the blessings of the Mahadev and our elders",
       introTop: "The wedding of", open: "Open invitation",
       intro: "Together with our families, we joyfully invite you to the wedding of",
       bride: "Khushi", groom: "Shikher",
@@ -35,7 +35,7 @@
       blessing: "Your presence and blessings will make our day complete.",
       coordTitle: "Family coordinators",
       coordText: "For help reaching the venue or any questions, please call us.",
-      signoff: "With love, Khushi & Shikher",
+      signoff: "With love, Goyal Family",
       today: "Today is the wedding day!", done: "Thank you for celebrating with us.",
       muteLabel: "Mute music", playLabel: "Play music",
       waText: "You are warmly invited to the wedding of Khushi & Shikher on Saturday, 20 February 2027 at 7:00 PM, The Sapphire Grand, Meerut.",
