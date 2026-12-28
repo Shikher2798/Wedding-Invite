@@ -95,9 +95,6 @@
   details.reach summary::-webkit-details-marker { display: none; }
   details.reach[open] .chev { transform: rotate(180deg); }
   .chev { transition: transform .3s; }
-  section[id], article[id] { scroll-margin-top: 0; }
-#couple, #event { scroll-margin-top: -80px; }
-@media (min-width: 640px) { #couple, #event { scroll-margin-top: -112px; } }
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
